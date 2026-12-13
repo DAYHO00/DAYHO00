@@ -14,6 +14,6 @@
 <br />
 <br />
 
-- 👨‍💻 Focused on turning complex requirements into reliable systems.
-- 💬 An interest lies in understanding how users, data, and business logic connect in real-world applications.
-- 🌱 Growth comes from continuous learning and building practical solutions.
+- 👨‍💻 Passionate about transforming complex requirements into reliable and scalable systems.
+- 💬 Interested in understanding how users, data, and business logic interact to create meaningful solutions.
+- 🌱 Committed to continuous learning, practical problem-solving, and delivering real-world value.
