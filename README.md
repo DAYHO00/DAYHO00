@@ -14,6 +14,6 @@
 <br />
 <br />
 
-- 👨‍💻 Passionate about transforming complex requirements into reliable and scalable systems.
-- 💬 Interested in understanding how users, data, and business logic interact to create meaningful solutions.
-- 🌱 Committed to continuous learning, practical problem-solving, and delivering real-world value
+- 👨‍💻 Simplify complex problems and build reliable solutions that matter.
+- 🔍 Always ask one more "Why?" to understand the bigger picture.
+- 🌱 Becoming a better version of myself, one day at a time.
