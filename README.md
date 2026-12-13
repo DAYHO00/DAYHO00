@@ -14,10 +14,6 @@
 <br />
 <br />
 
-- 👨‍💻 복잡한 요구사항을 안정적인 시스템으로 구현
-- 💬 사용자, 데이터, 비즈니스의 연결
-- 🌱 지속적인 학습과 실질적인 문제 해결
-
 - 👨‍💻 Turning complex requirements into reliable systems.
 - 💬 Connecting users, data, and business.
 - 🌱 Learning continuously and solving real-world problems.
