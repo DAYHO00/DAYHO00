@@ -14,6 +14,6 @@
 <br />
 <br />
 
-- 👨‍💻 Turning complex requirements into reliable systems.
-- 💬 Connecting users, data, and business.
-- 🌱 Learning continuously and solving real-world problems.
+- 👨‍💻 Passionate about transforming complex requirements into reliable and scalable systems.
+- 💬 Interested in understanding how users, data, and business logic interact to create meaningful solutions.
+- 🌱 Committed to continuous learning, practical problem-solving, and delivering real-world value
